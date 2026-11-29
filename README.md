@@ -62,3 +62,13 @@ To make career preparation more personalized, measurable, and accessible through
 ---
 
 **Built with Python and AI.**
+
+
+
+## 🎥 Project Demonstration
+
+Watch the live demonstration of CareerPilot AI:
+
+[**▶ Watch CareerPilot AI Demo**](https://drive.google.com/file/d/1Y5fDVjM9sSZmcfQbVrhbkteU0MmfE0Zj/view?usp=sharing)
+
+This video demonstrates the core features of CareerPilot AI, including AI-powered resume analysis, skill-gap identification, personalised career roadmaps, project recommendations and mock interviews.
